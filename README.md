@@ -16,3 +16,6 @@ I would like to build a local-first web and voice ordering assistant for small f
 ## Reflection
 1. **What did the AI get right, and what did it get wrong or leave out?**
    The AI correctly wrote the core formula to calculate the arithmetic mean (`sum(grades) / len(grades)`), which works for normal lists and single-item lists. However, it left out handling for an empty list, which raises a `ZeroDivisionError` instead of returning `0` as required by the lab specification.
+
+2. **Why should you write tests before trusting AI-generated code?**
+   AI-generated code often looks clean and works for the "happy path," which makes it easy to miss edge cases like empty inputs, invalid types, or unexpected values. Writing tests beforehand gives you an objective check against your actual requirements and catches silent bugs before they break your program.
