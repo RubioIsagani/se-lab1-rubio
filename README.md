@@ -19,3 +19,6 @@ I would like to build a local-first web and voice ordering assistant for small f
 
 2. **Why should you write tests before trusting AI-generated code?**
    AI-generated code often looks clean and works for the "happy path," which makes it easy to miss edge cases like empty inputs, invalid types, or unexpected values. Writing tests beforehand gives you an objective check against your actual requirements and catches silent bugs before they break your program.
+
+3. **Why does it matter that your commits show your real name and email?**
+   Git commit history serves as both proof of authorship and a clear audit trail for team collaboration. Linking commits to your real name and GitHub email ensures your contributions are properly credited on GitHub and makes it easy for teammates or instructors to know who made each change and why.
